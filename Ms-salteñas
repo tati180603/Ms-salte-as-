@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ms. Salteñas</title>
+    <style>
+        /* Paleta de colores */
+        :root {
+            --rojo: #e63946;
+            --naranja: #ff9e6d;
+            --blanco: #ffffff;
+            --cafe: #6b4f4f;
+            --cafe-claro: #d4c1ac;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--blanco);
+            color: var(--cafe);
+        }
+
+        header {
+            background-color: var(--rojo);
+            color: var(--blanco);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+            padding: 2rem;
+            border-radius: 12px;
+            background-color: var(--cafe-claro);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: var(--rojo);
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        section p {
+            line-height: 1.6;
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+
+        /* Menú */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .menu-item {
+            background-color: var(--blanco);
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .menu-item h3 {
+            color: var(--rojo);
+            margin-bottom: 0.8rem;
+        }
+
+        .menu-item p {
+            color: var(--cafe);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--naranja);
+            font-size: 1.2rem;
+        }
+
+        /* Organigrama */
+        .org-chart {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .org-level {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .org-card {
+            background-color: var(--blanco);
+            border: 2px solid var(--rojo);
+            border-radius: 10px;
+            padding: 1.2rem;
+            width: 220px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .org-card h3 {
+            color: var(--rojo);
+            margin-bottom: 0.4rem;
+        }
+
+        .org-card p {
+            font-size: 1rem;
+            color: var(--cafe);
+        }
+
+        .line {
+            width: 2px;
+            height: 30px;
+            background-color: var(--rojo);
+        }
+
+        footer {
+            background-color: var(--cafe);
+            color: var(--blanco);
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .menu, .org-level {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+                align-items: center;
+            }
+            header h1 {
+                font-size: 2.2rem;
+            }
+            .org-card {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ms. Salteñas</h1>
+        <p>El sabor auténtico de Bolivia en cada salteña</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Nuestra Misión</h2>
+            <p>
+                En Ms. Salteñas, nos comprometemos a elaborar salteñas artesanales con ingredientes frescos y recetas tradicionales,
+                ofreciendo un sabor auténtico que celebra la riqueza culinaria boliviana y brinda una experiencia cálida y memorable
+                a cada cliente.
+            </p>
+        </section>
+
+        <section>
+            <h2>Nuestra Visión</h2>
+            <p>
+                Ser la marca referente de salteñas en Bolivia, reconocida por su calidad, autenticidad y servicio excepcional,
+                expandiéndonos con responsabilidad y orgullo por nuestras raíces.
+            </p>
+        </section>
+
+        <section>
+            <h2>Nuestro Equipo</h2>
+            <div class="org-chart">
+                <!-- Nivel 1: Dueño -->
+                <div class="org-level">
+                    <div class="org-card">
+                        <h3>Alejandro Corini</h3>
+                        <p><strong>Dueño</strong></p>
+                    </div>
+                </div>
+
+                <!-- Línea divisoria -->
+                <div class="line"></div>
+
+                <!-- Nivel 2: Gerente General -->
+                <div class="org-level">
+                    <div class="org-card">
+                        <h3>Tatiana Canaviri</h3>
+                        <p><strong>Gerente General</strong></p>
+                    </div>
+                </div>
+
+                <!-- Línea divisoria -->
+                <div class="line"></div>
+
+                <!-- Nivel 3: Empleados -->
+                <div class="org-level">
+                    <div class="org-card">
+                        <h3>Erick Luna</h3>
+                        <p>Empleado</p>
+                    </div>
+                    <div class="org-card">
+                        <h3>Ricardo Mamani</h3>
+                        <p>Empleado</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Nuestro Menú</h2>
+            <div class="menu">
+                <div class="menu-item">
+                    <h3>Salteña Tradicional</h3>
+                    <p>Rellena con carne de res, papas, arvejas, huevo duro y aceitunas.</p>
+                    <div class="price">Bs 12</div>
+                </div>
+                <div class="menu-item">
+                    <h3>Salteña Picante</h3>
+                    <p>Con un toque de ají y especias para los amantes del picante.</p>
+                    <div class="price">Bs 13</div>
+                </div>
+                <div class="menu-item">
+                    <h3>Salteña Vegetariana</h3>
+                    <p>Hecha con verduras frescas, quinoa y especias naturales.</p>
+                    <div class="price">Bs 11</div>
+                </div>
+                <div class="menu-item">
+                    <h3>Salteña de Pollo</h3>
+                    <p>Suave y jugosa, con pollo desmenuzado y verduras.</p>
+                    <div class="price">Bs 12</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Ms. Salteñas. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
